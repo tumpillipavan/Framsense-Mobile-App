@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="feature-permission_handler_android">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/farmsense_mobile/build/permission_handler_android/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-permission_handler_android.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

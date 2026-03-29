@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="feature-speech_to_text">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/farmsense_mobile/build/speech_to_text/intermediates/merged_java_res/debug/mergeDebugJavaResource/feature-speech_to_text.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
